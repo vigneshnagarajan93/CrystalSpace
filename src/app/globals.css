@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --white: #FFFFFF;
+    --white-warm: #F9F7F4;
+    --white-cool: #F4F6F9;
+    --off-black: #0D0D0D;
+    --crystal: #B8D4E3;
+    --crystal-deep: #7AAFC9;
+    --crystal-glow: rgba(184, 212, 227, 0.25);
+    --text-primary: #111111;
+    --text-secondary: #555555;
+    --text-tertiary: #999999;
+    --text-inverse: #FFFFFF;
+    --border-subtle: rgba(0,0,0,0.06);
+    --border-default: rgba(0,0,0,0.12);
+    --border-strong: rgba(0,0,0,0.24);
+    --ease-smooth: cubic-bezier(0.4, 0.0, 0.2, 1.0);
+    --ease-enter: cubic-bezier(0.0, 0.0, 0.2, 1.0);
+    --ease-exit: cubic-bezier(0.4, 0.0, 1.0, 1.0);
+    --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  html {
+    scroll-behavior: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background: var(--white);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+    cursor: none;
+  }
+
+  ::selection {
+    background: var(--crystal);
+    color: var(--off-black);
+  }
+
+  /* Lenis smooth scroll */
+  html.lenis, html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .section-pad {
+    @apply px-4 md:px-6 lg:px-10;
+    padding-top: clamp(80px, 10vw, 160px);
+    padding-bottom: clamp(80px, 10vw, 160px);
+  }
+  .content-max {
+    @apply max-w-[1200px] mx-auto;
+  }
+}
