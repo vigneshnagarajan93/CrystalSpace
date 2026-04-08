@@ -18,8 +18,8 @@ export default function Contact() {
           <div className="flex flex-col gap-8 mt-auto">
             <div className="flex flex-col gap-2">
                <span className="font-mono text-xs uppercase text-black/40">Direct Line</span>
-               <a href="mailto:hello@crystalspace.agency" className="font-sans text-xl hover:text-black/60 transition-colors">
-                 hello@crystalspace.agency
+               <a href="mailto:contact@crystalspace.org" className="font-sans text-xl hover:text-black/60 transition-colors">
+                 contact@crystalspace.org
                </a>
             </div>
             <div className="flex flex-col gap-2">

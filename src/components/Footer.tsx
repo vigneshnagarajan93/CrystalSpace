@@ -42,15 +42,7 @@ export default function Footer() {
         </div>
 
         {/* Col 4: Contact */}
-        <div className="flex flex-col gap-2">
-          <a href="mailto:YOUR_EMAIL" className="font-mono text-[13px] text-white/40 hover:text-white transition-colors duration-instant">
-            [YOUR_EMAIL]
-          </a>
-          <a href="https://wa.me/YOUR_WHATSAPP" className="font-mono text-[13px] text-white/40 hover:text-white transition-colors duration-instant">
-            [YOUR_WHATSAPP]
-          </a>
-          <p className="font-sans text-[12px] text-white/25 mt-2">Available Mon–Sat</p>
-        </div>
+       
       </div>
 
       {/* Bottom bar */}
